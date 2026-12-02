@@ -28,7 +28,7 @@ Requires Python 3. Uses only the standard library (`csv`, `os`, `datetime`).
 
 ## Team
 - Dameer Ulla Khan (S26CSEU0275)
-- Priyanshu Ransiwal
-- Devansh Vardhan
-- Atharv
+- Priyanshu Ransiwal (S26CSEU0286)
+- Devansh Vardhan (S26CSEU0267)
+- Atharv (S26CSEU0285)
 - Tanisha (S26CSEU0288)
