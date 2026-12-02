@@ -1,0 +1,5 @@
+item_id,status,item_name,category,description,location,date_reported,contact,record_state
+ITM001,Lost,Black wallet,Accessories,Black leather wallet with student ID,Library,2026-10-15,student@example.edu,Open
+ITM002,Found,Wallet,Accessories,Black wallet with student card inside,Library,2026-10-16,helpdesk@example.edu,Open
+ITM003,Found,Blue water bottle,Bottle,Blue steel bottle,Cafeteria,2026-10-16,security@example.edu,Open
+ITM004,Lost,USB drive,Electronics,Small silver USB drive,Lab 2,2026-10-14,student2@example.edu,Resolved
